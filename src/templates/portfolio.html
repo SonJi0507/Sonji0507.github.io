@@ -43,6 +43,11 @@
     <h1>{{ project.title }}</h1>
     <p class="lede">{{ project.overview }}</p>
 
+    {% if project.slug == "our-bible-note" %}
+    <div class="obn">
+      {% include "obn.html" %}
+    </div>
+    {% else %}
     <h2>문제</h2>
     <p>{{ project.problem }}</p>
 
@@ -77,6 +82,7 @@
     </ul>
     {% else %}
     <p>공개된 Repository나 제품 링크는 없습니다.</p>
+    {% endif %}
     {% endif %}
   </article>
   {% endfor %}

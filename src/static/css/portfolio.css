@@ -116,6 +116,98 @@ a { color: #8a5a2b; text-decoration: none; }
   margin-inline: auto;
 }
 
+.obn-meta,
+.tech-rows { margin: 0.3rem 0 0.7rem; }
+
+.obn-meta div,
+.tech-rows div {
+  display: grid;
+  grid-template-columns: 6.4rem 1fr;
+  gap: 0.2rem 0.6rem;
+  padding: 0.28rem 0;
+  border-top: 1px solid #e4ddd2;
+}
+
+.obn-meta {
+  padding: 0.2rem 0.7rem;
+  background: #f6f3ee;
+  border-radius: 8px;
+}
+
+.obn-meta div:first-child { border-top: 0; }
+.obn-meta dt, .tech-rows dt { color: #57534e; font-weight: 600; }
+.obn-meta dd, .tech-rows dd { margin: 0; }
+
+.badge {
+  display: inline-block;
+  margin-left: 0.3rem;
+  padding: 0 0.4rem;
+  border-radius: 999px;
+  background: #f1e6d6;
+  color: #7a4f1f;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.sec-no { color: #8a5a2b; font-size: 0.78rem; margin-right: 0.35rem; }
+
+.obn-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.7rem;
+  align-items: center;
+  margin: 0.3rem 0 0.6rem;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.4rem;
+  margin: 0.3rem 0 0.6rem;
+  padding: 0;
+  list-style: none;
+}
+
+.steps li {
+  margin: 0;
+  padding: 0.4rem 0.45rem;
+  border: 1px solid #e4ddd2;
+  border-radius: 8px;
+  font-size: 0.78rem;
+  break-inside: avoid;
+}
+
+.steps strong { display: block; margin: 0.1rem 0 0.15rem; }
+
+.obn-note {
+  padding: 0.45rem 0.55rem 0.2rem;
+  border: 1px solid #e4ddd2;
+  border-radius: 8px;
+}
+
+.obn-note h3 { margin: 0 0 0.2rem; font-size: 0.92rem; }
+.obn-note.done h3 { color: #2f6b3a; }
+.obn-note.wip h3 { color: #8a5a2b; }
+
+.shot { margin: 0.25rem 0 0.6rem; break-inside: avoid; page-break-inside: avoid; }
+.shot img { display: block; width: 100%; height: auto; border: 1px solid #e4ddd2; border-radius: 8px; }
+.shot figcaption, .diagram figcaption { margin-top: 0.2rem; color: #57534e; font-size: 0.75rem; }
+
+.quote {
+  margin: 0.3rem 0 0.6rem;
+  padding-left: 0.6rem;
+  border-left: 3px solid #8a5a2b;
+}
+
+.diagram .node-ring { fill: #f4f1ea; stroke: #8a5a2b; }
+.diagram .node-core { fill: #8a5a2b; }
+.diagram .node-side { fill: #57534e; }
+.diagram .host { fill: none; stroke: #d6d0c4; stroke-dasharray: 4 3; }
+
+.concept .diagram-svg { max-height: 5.2cm; }
+.arch .diagram-svg { max-height: 5.6cm; }
+.shot img { max-height: 7.2cm; object-fit: contain; object-position: top center; }
+
 @media screen {
   body { background: #e7e2d8; }
   .cover,

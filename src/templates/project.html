@@ -3,7 +3,7 @@
   <p class="kicker">{{ project.kicker }}{% if project.when %} · {{ project.when }}{% endif %}</p>
   <h1>{{ project.title }}</h1>
   <p class="lede">{{ project.overview }}</p>
-  {% if project.links %}
+  {% if project.links and project.slug != "our-bible-note" %}
   <p class="actions">
     {% for link in project.links %}
     <a href="{{ link.href }}" rel="noopener noreferrer">{{ link.label }}</a>
@@ -12,6 +12,11 @@
   {% endif %}
 </section>
 
+{% if project.slug == "our-bible-note" %}
+<section class="prose obn">
+  {% include "obn.html" %}
+</section>
+{% else %}
 <section class="prose">
   <h2>문제</h2>
   <p>{{ project.problem }}</p>
@@ -43,3 +48,4 @@
   <p>공개된 Repository나 제품 링크는 없습니다.</p>
   {% endif %}
 </section>
+{% endif %}

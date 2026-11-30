@@ -37,6 +37,13 @@
     </dl>
   </header>
 
+  <section class="career-sheet" id="career" aria-labelledby="career-heading">
+    <p class="kicker">Experience</p>
+    <h1 id="career-heading">경력</h1>
+    <p class="lede">최근 경력부터 적었습니다.</p>
+    {% include "timeline.html" %}
+  </section>
+
   {% for project in projects %}
   <article class="case" id="{{ project.slug }}">
     <p class="kicker">{{ "%02d"|format(loop.index) }} · {{ project.kicker }}{% if project.when %} · {{ project.when }}{% endif %}</p>

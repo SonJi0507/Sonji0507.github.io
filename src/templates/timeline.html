@@ -1,0 +1,13 @@
+<ol class="timeline">
+  {% for item in career %}
+  <li class="timeline-item{% if item.current %} is-current{% endif %}">
+    <div class="timeline-track" aria-hidden="true"><span class="timeline-marker"></span></div>
+    <div class="timeline-body">
+      <p class="timeline-period">{{ item.period }}</p>
+      <h3 class="timeline-title">{{ item.org }}</h3>
+      {% if item.role %}<p class="timeline-role">{{ item.role }}</p>{% endif %}
+      <p class="timeline-summary">{{ item.summary }}</p>
+    </div>
+  </li>
+  {% endfor %}
+</ol>

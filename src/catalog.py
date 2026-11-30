@@ -1,4 +1,4 @@
-"""Public portfolio projects. Facts stay inside the vetted career note."""
+"""Public portfolio projects and the vetted career timeline."""
 
 SITE = {
     "name": "손지혁",
@@ -10,6 +10,46 @@ SITE = {
     "github_label": "github.com/SonJi0507",
     "site": "https://sonji0507.github.io",
 }
+
+CAREER = [
+    {
+        "period": "2025.05 - 현재",
+        "org": "주식회사 미피아 (Mippia Inc.)",
+        "role": "백엔드 개발자",
+        "summary": "음원 분석 API 플랫폼을 구축하고, B2B 결제·과금과 서비스 운영·성능 개선을 맡고 있습니다.",
+        "current": True,
+    },
+    {
+        "period": "2023.08 - 2025.03",
+        "org": "(주) 얼리페이",
+        "role": "백엔드 개발자",
+        "summary": "가게 매출 선정산 서비스의 정산·부과 백엔드를 개발하고, 외부 금융사 연동과 보안 대응을 맡았습니다.",
+    },
+    {
+        "period": "2022.08 - 2023.04",
+        "org": "웰컴에프앤디(주)",
+        "role": "개발자",
+        "summary": "금융 데이터 통합 모니터링, 사내 자산관리, 실물자산 Custody 서비스를 개발했습니다.",
+    },
+    {
+        "period": "2021.12 - 2022.07",
+        "org": "(주)브랜드콘텐츠",
+        "role": "개발자",
+        "summary": "수원시청 홈페이지 개발·유지보수와 인공지능 학습용 데이터 구축을 맡았습니다.",
+    },
+    {
+        "period": "2021.04 - 2021.12",
+        "org": "개발 커리어 전환",
+        "role": "",
+        "summary": "인공지능 개발자 양성 교육을 수료하고, 소방안전 AI 예측 경진대회에서 우수상을 받았습니다.",
+    },
+    {
+        "period": "2019.01 - 2021.04",
+        "org": "인천공항시설관리 주식회사",
+        "role": "전기 및 소방 엔지니어",
+        "summary": "인천공항 T1 자동화재탐지설비를 운영·관리했습니다.",
+    },
+]
 
 PROJECTS = [
     {

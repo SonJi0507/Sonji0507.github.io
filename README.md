@@ -2,7 +2,7 @@
 
 백엔드 개발자 포트폴리오입니다. [GitHub Pages](https://sonji0507.github.io).
 
-소개, 프로젝트, 연락, 제출용 PDF를 정적 페이지로 빌드합니다. 로컬 빌드는 [DEVELOPMENT.md](DEVELOPMENT.md)를 보세요.
+소개, 경력, 프로젝트, 연락, 제출용 PDF를 정적 페이지로 빌드합니다. 로컬 빌드는 [DEVELOPMENT.md](DEVELOPMENT.md)를 보세요.
 
 ## PDF
 

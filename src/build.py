@@ -14,7 +14,7 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "src"))
-from catalog import PROJECTS, SITE  # noqa: E402
+from catalog import CAREER, PROJECTS, SITE  # noqa: E402
 
 PAGES = ROOT / "src" / "pages"
 TEMPLATES = ROOT / "src" / "templates"
@@ -139,7 +139,7 @@ def write_html(path: Path, html: str) -> None:
 
 def render_catalog(env: Environment) -> list[str]:
     base = env.get_template("base.html")
-    home_body = env.get_template("home.html").render(site=SITE, projects=PROJECTS)
+    home_body = env.get_template("home.html").render(site=SITE, projects=PROJECTS, career=CAREER)
     index_body = env.get_template("projects_index.html").render(site=SITE, projects=PROJECTS)
     project_template = env.get_template("project.html")
     portfolio = env.get_template("portfolio.html")
@@ -150,7 +150,7 @@ def render_catalog(env: Environment) -> list[str]:
             DIST / "index.html",
             "/",
             f"{SITE['name']} · {SITE['role']}",
-            f"{SITE['role']} {SITE['name']}의 프로젝트 포트폴리오. {SITE['summary']}",
+            f"{SITE['role']} {SITE['name']}의 경력과 프로젝트 포트폴리오. {SITE['summary']}",
             home_body,
         ),
         (
@@ -188,6 +188,7 @@ def render_catalog(env: Environment) -> list[str]:
         portfolio.render(
             site=SITE,
             projects=PROJECTS,
+            career=CAREER,
             canonical=canonical_href("/portfolio/"),
             abs_url=lambda href: href if href.startswith("http") or href.startswith("mailto:") else f"{CANONICAL_ORIGIN}{href}",
         )
